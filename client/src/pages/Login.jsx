@@ -50,6 +50,11 @@ const Login = () => {
         Employee Management System
       </div>
       <div className="bg-gray-100 p-6 rounded-lg max-w-sm mx-auto mt-8 shadow-md">
+  {/* Note for testing */}
+  <p className="text-sm text-gray-600 mb-4">
+    <span className="font-semibold">For testing:</span> Email: farhinbashira@gmail.com | Password: aaaa
+  </p>
+
   <p className="font-bold text-lg mb-2">Admin</p>
   <p className="mb-1">
     <span className="font-semibold">Email:</span> admin@admin.com
